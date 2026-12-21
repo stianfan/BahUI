@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>float_level_exp_window</Name>
+        <WindowId>float_level_exp</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>210</Width>
+        <Height>46</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <LabelDef>
+            <Position>
+                <X>55</X>
+                <Y>-3</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>title</FontName>
+            <Width>50</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>Level</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>102</X>
+                <Y>-3</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>title</FontName>
+            <Width>32</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_level</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>176</X>
+                <Y>18</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>32</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>summary_exp_coarse</Adapter>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>186</X>
+                <Y>18</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>16</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>.</Data>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>190</X>
+                <Y>18</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>17</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>summary_exp_fine</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <StatusBarDef>
+            <Position>
+                <X>0</X>
+                <Y>16</Y>
+            </Position>
+            <TemplateName>_bar-xp-bub</TemplateName>
+            <AdapterName>summary_exp_coarse</AdapterName>
+            <Width>210</Width>
+        </StatusBarDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_bar-xp</TemplateName>
+            <AdapterName>summary_exp_fine</AdapterName>
+        </StatusIconDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>80</X>
+                <Y>2</Y>
+            </Position>
+            <TemplateName>_m-bag</TemplateName>
+        </ButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

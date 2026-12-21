@@ -1,0 +1,439 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <Font>
+        <Name>button_small</Name>
+        <File>fonts/button_10.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>button_large</Name>
+        <File>fonts/button_12.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>brit9</Name>
+        <File>fonts/brit9gry_light.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>brit9s</Name>
+        <File>fonts/brit9gry_sharp.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>arial9</Name>
+        <File>fonts/arial09.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>arial11</Name>
+        <File>fonts/arial11b.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>arial14</Name>
+        <File>fonts/arial14.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>title</Name>
+        <File>fonts/title_24.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>barb10</Name>
+        <File>fonts/barbedor_10.tga</File>
+    </Font>
+
+
+    <TTFFont>
+        <Name>chat_small</Name>
+        <File>fonts/MyriadPro-Regular.ttf</File>
+        <Height>10</Height>
+        <Antialiased>true</Antialiased>
+        <Hint>2</Hint>
+    </TTFFont>
+
+
+    <TTFFont>
+        <Name>chat_large</Name>
+        <File>fonts/MyriadPro-Regular.ttf</File>
+        <Height>13</Height>
+        <Antialiased>true</Antialiased>
+        <Hint>2</Hint>
+    </TTFFont>
+
+
+    <TTFFont>
+        <Name>myriadbold</Name>
+        <File>fonts/MyriadPro-Semibold.ttf</File>
+        <Height>13</Height>
+        <Antialiased>true</Antialiased>
+        <Hint>2</Hint>
+    </TTFFont>
+
+
+    <TTFFont>
+        <Name>minion</Name>
+        <File>fonts/MinionPro-Regular.ttf</File>
+        <Height>16</Height>
+        <Antialiased>true</Antialiased>
+        <Hint>2</Hint>
+    </TTFFont>
+
+
+    <Texture>
+        <Name>page1</Name>
+        <File>custom/atlantis_01.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>page2</Name>
+        <File>custom/atlantis_02.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>page3</Name>
+        <File>custom/atlantis_03.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>page4</Name>
+        <File>atlantis/atlantis_04.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>compass</Name>
+        <File>custom/compass.bmp</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>small_arrows</Name>
+        <File>atlantis/smallarrows.dds</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>selected_icon</Name>
+        <File>atlantis/selected_icon.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>emoticons</Name>
+        <File>atlantis/emoticons.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>slider</Name>
+        <File>atlantis/slider.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>frames_win</Name>
+        <File>atlantis/frames_win.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>navigation</Name>
+        <File>atlantis/navigation.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>page4b</Name>
+        <File>atlantis/atlantis_04b.tga</File>
+    </Texture>
+
+
+    <Font>
+        <Name>arial9b</Name>
+        <File>custom/arial09b.tga</File>
+    </Font>
+
+
+    <Texture>
+        <Name>icons</Name>
+        <File>custom/icons.tga</File>
+    </Texture>
+
+
+    <Font>
+        <Name>overpass-shadow</Name>
+        <File>custom/overp_shadow.tga</File>
+    </Font>
+
+
+    <Texture>
+        <Name>_p-end-m</Name>
+        <File>custom/player-end-mini.tga</File>
+    </Texture>
+
+
+    <Font>
+        <Name>_hack</Name>
+        <File>custom/overp_shadow-color.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>_chat</Name>
+        <File>custom/overp_shadow-chat.tga</File>
+    </Font>
+
+
+    <Texture>
+        <Name>_daoc</Name>
+        <File>custom/daoc.tga</File>
+    </Texture>
+
+
+    <Font>
+        <Name>_big</Name>
+        <File>custom/overhead_24.tga</File>
+    </Font>
+
+
+    <Include>custom0_window.xml</Include>
+
+
+    <Texture>
+        <Name>skl</Name>
+        <File>custom/SKL_1600.bmp</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>spl-1</Name>
+        <File>custom/SPL_100.bmp</File>
+    </Texture>
+
+
+    <Include>custom1_window.xml</Include>
+
+
+    <Texture>
+        <Name>_bar-hp</Name>
+        <File>custom/_bar-hp.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-pow</Name>
+        <File>custom/_bar-pow.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-end</Name>
+        <File>custom/_bar-end.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-targ</Name>
+        <File>custom/_bar-target.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-pet</Name>
+        <File>custom/_bar-pet.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-end-mini</Name>
+        <File>custom/_bar-end-mini.tga</File>
+    </Texture>
+
+
+    <Include>custom2_window.xml</Include>
+
+
+    <Include>custom10_window.xml</Include>
+
+
+    <Include>custom11_window.xml</Include>
+
+
+    <Include>custom12_window.xml</Include>
+
+
+    <Include>custom13_window.xml</Include>
+
+
+    <Texture>
+        <Name>_bar-pow-mini</Name>
+        <File>custom/_bar-pow-mini.tga</File>
+    </Texture>
+
+
+    <Font>
+        <Name>_font-number</Name>
+        <File>custom/_font-money.tga</File>
+    </Font>
+
+
+    <Texture>
+        <Name>icons2</Name>
+        <File>custom/icons2.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-xp</Name>
+        <File>custom/_bar-xp.tga</File>
+    </Texture>
+
+
+    <Font>
+        <Name>_arial9red</Name>
+        <File>custom/arial09red.tga</File>
+    </Font>
+
+
+    <Texture>
+        <Name>_hh-hp</Name>
+        <File>custom/_hh-hp.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_hh-select</Name>
+        <File>custom/_hh-selecta.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-128-end</Name>
+        <File>custom/_bar-end-128.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-128-pow</Name>
+        <File>custom/_bar-pow-128.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_bar-128-hp</Name>
+        <File>custom/_bar-hp-128.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_mapicons</Name>
+        <File>custom/map_icons.tga</File>
+    </Texture>
+
+
+    <Include>custom3_window.xml</Include>
+
+
+    <Texture>
+        <Name>compas</Name>
+        <File>custom/compasssmol.bmp</File>
+    </Texture>
+
+
+    <Font>
+        <Name>_over-ebdbb2</Name>
+        <File>custom/overp_shadow-ebdbb2.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>_arial9b-ebdbb2</Name>
+        <File>custom/arial09b-ebdbb2.tga</File>
+    </Font>
+
+
+    <Texture>
+        <Name>_status-icons</Name>
+        <File>custom/status_effect_icon2.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_num</Name>
+        <File>custom/_num.tga</File>
+    </Texture>
+
+
+    <Include>custom14_window.xml</Include>
+
+
+    <Include>custom4_window.xml</Include>
+
+
+    <Font>
+        <Name>_font-quiver</Name>
+        <File>custom/arial09num.tga</File>
+    </Font>
+
+
+    <Font>
+        <Name>_font-nonum</Name>
+        <File>custom/overp_shadow-nonumbr.tga</File>
+    </Font>
+
+
+    <Include>custom5_window.xml</Include>
+
+
+    <Texture>
+        <Name>_hh-pow</Name>
+        <File>custom/_hh-pow.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>_hh-end</Name>
+        <File>custom/_hh-end.tga</File>
+    </Texture>
+
+
+    <Include>custom6_window.xml</Include>
+
+
+    <Include>custom7_window.xml</Include>
+
+
+    <Include>custom8_window.xml</Include>
+
+
+    <Include>custom9_window.xml</Include>
+
+
+    <Texture>
+        <Name>_hh-center</Name>
+        <File>custom/_hh-center.tga</File>
+    </Texture>
+
+
+</Root_Element>

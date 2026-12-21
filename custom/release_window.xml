@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://daoc.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>release_window</Name>
+        <WindowId>Release</WindowId>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>200</TitleWidth>
+        <TitleHeight>22</TitleHeight>
+        <Width>200</Width>
+        <Height>75</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>200</Width>
+            <Height>48</Height>
+        </FullResizeImageDef>
+
+
+        <StatusIconDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_bar-pet</TemplateName>
+            <AdapterName>release_timer_time</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>2</Y>
+            </Position>
+            <TemplateName>_bar-pet</TemplateName>
+            <AdapterName>release_timer_time</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>_bar-pet</TemplateName>
+            <AdapterName>release_timer_time</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>9</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>200</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Bizquit</Data>
+            <Adapter>release_timer_text</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>29</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>House</Label>
+            <OnClickEvent>ReleaseToHouse</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>69</X>
+                <Y>29</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>City</Label>
+            <OnClickEvent>ReleaseToCity</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>134</X>
+                <Y>29</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Bind</Label>
+            <OnClickEvent>ReleaseToBind</OnClickEvent>
+        </ButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <OffsetBottom>true</OffsetBottom>
+            </Alignment>
+            <TemplateName>_button-gen-red</TemplateName>
+            <Label>Release</Label>
+            <Width>200</Width>
+            <OnClickEvent>Release</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

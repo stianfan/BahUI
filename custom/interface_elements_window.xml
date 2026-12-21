@@ -1,0 +1,572 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>interface_elements_window</Name>
+        <WindowId>interface_elements</WindowId>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>300</TitleWidth>
+        <TitleHeight>20</TitleHeight>
+        <Width>300</Width>
+        <Height>320</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <ControlId>ImageBackground</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>300</Width>
+            <Height>320</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>36</G>
+                <B>29</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>300</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Interface Elements</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>32</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Summary</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>60</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Meele</Label>
+            <OnClickEvent>ToggleCustom2</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>80</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Caster</Label>
+            <OnClickEvent>ToggleFloatChampXP</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>100</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Sprint</Label>
+            <OnClickEvent>ToggleSummary</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Classic</Label>
+            <OnClickEvent>ToggleCustom5</OnClickEvent>
+        </ButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>200</X>
+                <Y>32</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Info</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>50</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Level XP</Label>
+            <OnClickEvent>ToggleFloatLevelXP</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>70</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Realm XP</Label>
+            <OnClickEvent>ToggleFloatRealmXP</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>90</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Compass</Label>
+            <OnClickEvent>ToggleCompassWindow</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>110</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Ping</Label>
+            <OnClickEvent>TogglePerformanceMeter</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>130</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Clock</Label>
+            <OnClickEvent>ToggleClock</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>150</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Friends</Label>
+            <OnClickEvent>ToggleMiniFriends</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>170</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>stats</Label>
+            <OnClickEvent>ToggleCustom3</OnClickEvent>
+        </ButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>152</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Class</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>170</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Conc</Label>
+            <OnClickEvent>ToggleFloatTarget</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>190</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Pet Cmd</Label>
+            <OnClickEvent>ToggleMiniPet</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>210</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Pet Buff</Label>
+            <OnClickEvent>ToggleCustom1</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>230</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Quiver</Label>
+            <OnClickEvent>ToggleQuiver</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>20</X>
+                <Y>250</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Pulse</Label>
+            <OnClickEvent>ToggleCustom10</OnClickEvent>
+        </ButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>32</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>50</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>List</Label>
+            <OnClickEvent>ToggleCustom0</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>70</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>w/buffs</Label>
+            <OnClickEvent>ToggleCustom4</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>90</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Line</Label>
+            <OnClickEvent>ToggleNewGroup</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>110</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Mini</Label>
+            <OnClickEvent>ToggleMiniGroup</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>130</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>BigBuffs</Label>
+            <OnClickEvent>ToggleGroupBuffs</OnClickEvent>
+        </ButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>200</X>
+                <Y>213</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Buttons</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>231</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Menu</Label>
+            <OnClickEvent>ToggleMenuBar</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>220</X>
+                <Y>251</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Actions</Label>
+            <OnClickEvent>ToggleCommandWindow</OnClickEvent>
+        </ButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>166</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Healer</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>178</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Helper</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>190</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>w/Buffs</Label>
+            <OnClickEvent>ToggleNewSummary</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>210</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>1 x 8</Label>
+            <OnClickEvent>ToggleCustom12</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>230</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>2 x 4</Label>
+            <OnClickEvent>ToggleCustom13</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>120</X>
+                <Y>250</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>3 x 3</Label>
+            <OnClickEvent>ToggleCustom14</OnClickEvent>
+        </ButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>280</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>300</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Single bars</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>300</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Target</Label>
+            <OnClickEvent>ToggleCustom6</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>90</X>
+                <Y>300</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Health</Label>
+            <OnClickEvent>ToggleCustom7</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>150</X>
+                <Y>300</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Power</Label>
+            <OnClickEvent>ToggleCustom8</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>210</X>
+                <Y>300</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>End</Label>
+            <OnClickEvent>ToggleCustom9</OnClickEvent>
+        </ButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

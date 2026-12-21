@@ -1,0 +1,324 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>quiver</Name>
+        <WindowId>WindowQuiver</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>39</Width>
+        <Height>139</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>32</Width>
+            <Height>32</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>37</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>32</Width>
+            <Height>32</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>70</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>32</Width>
+            <Height>32</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>103</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>32</Width>
+            <Height>32</Height>
+        </FullResizeImageDef>
+
+
+        <IconDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>quiver_icon0</AdapterName>
+            <IconId>234</IconId>
+            <Data></Data>
+            <OnClickEvent></OnClickEvent>
+            <StateAdapterName></StateAdapterName>
+            <LabelAdapterName></LabelAdapterName>
+            <HideLabel>1</HideLabel>
+        </IconDef>
+
+
+        <IconDef>
+            <ControlId>1001</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>37</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>quiver_icon1</AdapterName>
+            <IconId>235</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <ControlId>1002</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>70</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>quiver_icon2</AdapterName>
+            <IconId>236</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <ControlId>1003</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>103</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>quiver_icon3</AdapterName>
+            <IconId>237</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>5000</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>_quiver-bg</TemplateName>
+            <Width>32</Width>
+            <Height>32</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>16</X>
+                <Y>26</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>192</A>
+            </Color>
+            <FontName>_font-quiver</FontName>
+            <Width>24</Width>
+            <Height>16</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Adapter>quiver_count_string0</Adapter>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>4</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverAdd0</OnClickEvent>
+            <Width>32</Width>
+            <Height>32</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>4</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverSelect0</OnClickEvent>
+            <Width>32</Width>
+            <Height>20</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>16</X>
+                <Y>59</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>192</A>
+            </Color>
+            <FontName>_font-quiver</FontName>
+            <Width>24</Width>
+            <Height>16</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Adapter>quiver_count_string1</Adapter>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>37</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverAdd1</OnClickEvent>
+            <Width>32</Width>
+            <Height>32</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>37</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverSelect1</OnClickEvent>
+            <Width>32</Width>
+            <Height>20</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>16</X>
+                <Y>92</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>192</A>
+            </Color>
+            <FontName>_font-quiver</FontName>
+            <Width>24</Width>
+            <Height>16</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Adapter>quiver_count_string2</Adapter>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>70</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverAdd2</OnClickEvent>
+            <Width>32</Width>
+            <Height>32</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>70</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverSelect2</OnClickEvent>
+            <Width>32</Width>
+            <Height>20</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>16</X>
+                <Y>125</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>192</A>
+            </Color>
+            <FontName>_font-quiver</FontName>
+            <Width>24</Width>
+            <Height>16</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Adapter>quiver_count_string3</Adapter>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>103</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverAdd3</OnClickEvent>
+            <Width>32</Width>
+            <Height>32</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>4</X>
+                <Y>103</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>QuiverSelect3</OnClickEvent>
+            <Width>32</Width>
+            <Height>20</Height>
+        </InvisibleButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

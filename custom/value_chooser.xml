@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>value_chooser</Name>
+        <WindowId>ValueChooser</WindowId>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>128</TitleWidth>
+        <TitleHeight>18</TitleHeight>
+        <Width>128</Width>
+        <Height>96</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>128</Width>
+            <Height>96</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>8</X>
+                <Y>4</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>112</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Quantity</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>8</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>112</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>update me!</Data>
+            <Adapter>value_item_title</Adapter>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>32</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>button_left</TemplateName>
+            <OnClickEvent>ValueChooserDecrease</OnClickEvent>
+            <OnShiftClickEvent>ValueChooserShiftDecrease</OnShiftClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>82</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>button_right</TemplateName>
+            <OnClickEvent>ValueChooserIncrease</OnClickEvent>
+            <OnShiftClickEvent>ValueChooserShiftIncrease</OnShiftClickEvent>
+        </ButtonDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>55</X>
+                <Y>32</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>34</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>204</R>
+                <G>36</G>
+                <B>29</B>
+                <A>255</A>
+            </Color>
+            <Adapter>value_chooser_qty</Adapter>
+        </ScalarLabelDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>52</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <TemplateName>button_large</TemplateName>
+            <Label>Accept</Label>
+            <OnClickEvent>ValueChooserAccept</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>70</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <TemplateName>button_large</TemplateName>
+            <Label>Cancel</Label>
+            <OnClickEvent>ValueChooserCancel</OnClickEvent>
+        </ButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

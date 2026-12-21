@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>float_realm_exp_window</Name>
+        <WindowId>float_realm_exp</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>200</Width>
+        <Height>22</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <LabelDef>
+            <Position>
+                <X>50</X>
+                <Y>-1</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>title</FontName>
+            <Width>50</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>R</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>77</X>
+                <Y>-1</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>title</FontName>
+            <Width>32</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>realm_rank</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>86</X>
+                <Y>-1</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>title</FontName>
+            <Width>50</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>L</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>110</X>
+                <Y>-1</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>title</FontName>
+            <Width>32</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>realm_level</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>0</X>
+                <Y>23</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>200</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_realm_points</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>0</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>arial9b</FontName>
+            <Width>200</Width>
+            <Height>22</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>153</R>
+                <G>153</G>
+                <B>153</B>
+                <A>255</A>
+            </Color>
+            <Adapter>bounty_points</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>19</Y>
+            </Position>
+            <TemplateName>_bar-pet</TemplateName>
+            <AdapterName>realm_exp_fine</AdapterName>
+        </StatusIconDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

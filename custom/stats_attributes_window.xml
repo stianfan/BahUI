@@ -1,0 +1,1606 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>stats_attributes</Name>
+        <WindowId>StatsAttributes</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>192</Width>
+        <Height>416</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>0</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <TemplateName>_speed</TemplateName>
+        </ImageAreaDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>BackgroundImage</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>192</Width>
+            <Height>385</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-16</X>
+                <Y>239</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>hp</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>-16</X>
+                <Y>251</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>80</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>153</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_hitpoints</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>21</X>
+                <Y>239</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>af</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>31</X>
+                <Y>251</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>153</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_armor_factor</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>81</X>
+                <Y>239</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>ws</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>81</X>
+                <Y>251</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>153</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_weapon_skill</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>119</X>
+                <Y>239</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>100</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>wd</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>129</X>
+                <Y>251</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>153</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_weapon_damage</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1019</ControlId>
+            <Position>
+                <X>-5</X>
+                <Y>269</Y>
+            </Position>
+            <ToolTipID>24</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>str</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>281</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_strength</Adapter>
+            <ColorAdapter>stats_strength_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1020</ControlId>
+            <Position>
+                <X>36</X>
+                <Y>269</Y>
+            </Position>
+            <ToolTipID>25</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>con</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>36</X>
+                <Y>281</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_constitution</Adapter>
+            <ColorAdapter>stats_constitution_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1021</ControlId>
+            <Position>
+                <X>75</X>
+                <Y>269</Y>
+            </Position>
+            <ToolTipID>26</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>dex</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>75</X>
+                <Y>281</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_dexterity</Adapter>
+            <ColorAdapter>stats_dexterity_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1022</ControlId>
+            <Position>
+                <X>115</X>
+                <Y>269</Y>
+            </Position>
+            <ToolTipID>27</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>qui</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>115</X>
+                <Y>281</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_quickness</Adapter>
+            <ColorAdapter>stats_quickness_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1023</ControlId>
+            <Position>
+                <X>-5</X>
+                <Y>296</Y>
+            </Position>
+            <ToolTipID>28</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>int</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>308</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_intelligence</Adapter>
+            <ColorAdapter>stats_intelligence_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1024</ControlId>
+            <Position>
+                <X>36</X>
+                <Y>296</Y>
+            </Position>
+            <ToolTipID>29</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>emp</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>36</X>
+                <Y>308</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_empathy</Adapter>
+            <ColorAdapter>stats_empathy_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1025</ControlId>
+            <Position>
+                <X>75</X>
+                <Y>296</Y>
+            </Position>
+            <ToolTipID>30</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>pie</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>75</X>
+                <Y>308</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_piety</Adapter>
+            <ColorAdapter>stats_piety_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <ControlId>1026</ControlId>
+            <Position>
+                <X>115</X>
+                <Y>296</Y>
+            </Position>
+            <ToolTipID>31</ToolTipID>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>cha</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>115</X>
+                <Y>308</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_charisma</Adapter>
+            <ColorAdapter>stats_charisma_color</ColorAdapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>329</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>thrust</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>341</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_thrust_color</ColorAdapter>
+            <Adapter>stats_thrust</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>55</X>
+                <Y>329</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>crush</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>55</X>
+                <Y>341</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_crush_color</ColorAdapter>
+            <Adapter>stats_crush</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>120</X>
+                <Y>329</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>slash</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>120</X>
+                <Y>341</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_slash_color</ColorAdapter>
+            <Adapter>stats_slash</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>356</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>cold</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>368</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_cold_color</ColorAdapter>
+            <Adapter>stats_cold</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>55</X>
+                <Y>356</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>heat</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>55</X>
+                <Y>368</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_heat_color</ColorAdapter>
+            <Adapter>stats_heat</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>120</X>
+                <Y>356</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>matter</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>120</X>
+                <Y>368</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_matter_color</ColorAdapter>
+            <Adapter>stats_matter</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>382</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>spirit</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-5</X>
+                <Y>394</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_spirit_color</ColorAdapter>
+            <Adapter>stats_spirit</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>55</X>
+                <Y>382</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>body</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>55</X>
+                <Y>394</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_body_color</ColorAdapter>
+            <Adapter>stats_body</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>120</X>
+                <Y>382</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>energy</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>120</X>
+                <Y>394</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>80</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>stats_energy_color</ColorAdapter>
+            <Adapter>stats_energy</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>33</Y>
+            </Position>
+            <Color>
+                <R>102</R>
+                <G>102</G>
+                <B>102</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>20</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>lvl</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>0</X>
+                <Y>45</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>20</Width>
+            <Height>22</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Color>
+                <R>191</R>
+                <G>170</G>
+                <B>114</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_level</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>35</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>title</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>summary_title</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>52</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>stats_race</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>68</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>stats_profession</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>82</Y>
+            </Position>
+            <Color>
+                <R>181</R>
+                <G>165</G>
+                <B>124</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>stats_title</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>96</Y>
+            </Position>
+            <Color>
+                <R>153</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>guild_name</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>109</Y>
+            </Position>
+            <Color>
+                <R>102</R>
+                <G>102</G>
+                <B>102</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>guild_rank</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>121</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>realm_title</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-67</X>
+                <Y>143</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>280</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>R</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>80</X>
+                <Y>140</Y>
+            </Position>
+            <FontName>title</FontName>
+            <Width>36</Width>
+            <Height>22</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>realm_rank</Adapter>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>-33</X>
+                <Y>143</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>280</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>L</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>112</X>
+                <Y>140</Y>
+            </Position>
+            <FontName>title</FontName>
+            <Width>36</Width>
+            <Height>22</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>realm_level</Adapter>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>157</Y>
+            </Position>
+            <Color>
+                <R>102</R>
+                <G>102</G>
+                <B>102</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>realm points</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>0</X>
+                <Y>169</Y>
+            </Position>
+            <FontName>overpass-shadow</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>stats_realm_points</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>180</Y>
+            </Position>
+            <Color>
+                <R>102</R>
+                <G>102</G>
+                <B>102</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>bounty points</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>0</X>
+                <Y>192</Y>
+            </Position>
+            <FontName>overpass-shadow</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>bounty_points</Adapter>
+            <TextCentered>true</TextCentered>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>142</X>
+                <Y>53</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>50</Width>
+            <Height>22</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Color>
+                <R>102</R>
+                <G>102</G>
+                <B>102</B>
+                <A>255</A>
+            </Color>
+            <Adapter>house_lot</Adapter>
+            <TextCentered>true</TextCentered>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>208</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>192</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Tradeskill</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>218</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>192</Width>
+            <Height>44</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>craft_title</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>53</X>
+                <Y>38</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>ToggleTitle</OnClickEvent>
+            <Width>80</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>56</X>
+                <Y>97</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>Community</OnClickEvent>
+            <Width>80</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>240</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>Bonuses</OnClickEvent>
+            <Width>192</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>19</X>
+                <Y>271</Y>
+            </Position>
+            <ToolTipID>1</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>98</X>
+                <Y>270</Y>
+            </Position>
+            <ToolTipID>2</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>59</X>
+                <Y>270</Y>
+            </Position>
+            <ToolTipID>3</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>140</X>
+                <Y>269</Y>
+            </Position>
+            <ToolTipID>4</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>17</X>
+                <Y>296</Y>
+            </Position>
+            <ToolTipID>5</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>98</X>
+                <Y>297</Y>
+            </Position>
+            <ToolTipID>6</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>59</X>
+                <Y>297</Y>
+            </Position>
+            <ToolTipID>7</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>138</X>
+                <Y>297</Y>
+            </Position>
+            <ToolTipID>8</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>80</X>
+                <Y>329</Y>
+            </Position>
+            <ToolTipID>9</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>143</X>
+                <Y>329</Y>
+            </Position>
+            <ToolTipID>10</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>18</X>
+                <Y>328</Y>
+            </Position>
+            <ToolTipID>11</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>78</X>
+                <Y>356</Y>
+            </Position>
+            <ToolTipID>12</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>19</X>
+                <Y>357</Y>
+            </Position>
+            <ToolTipID>13</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>144</X>
+                <Y>356</Y>
+            </Position>
+            <ToolTipID>14</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>79</X>
+                <Y>385</Y>
+            </Position>
+            <ToolTipID>15</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>18</X>
+                <Y>383</Y>
+            </Position>
+            <ToolTipID>16</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>144</X>
+                <Y>383</Y>
+            </Position>
+            <ToolTipID>17</ToolTipID>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>32</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <ControlId>1030</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Label></Label>
+            <OnClickEvent>Mount</OnClickEvent>
+            <Width>24</Width>
+            <Height>24</Height>
+        </InvisibleButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

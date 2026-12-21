@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>timer</Name>
+        <WindowId>Timer</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>420</TitleWidth>
+        <TitleHeight>18</TitleHeight>
+        <Width>420</Width>
+        <Height>36</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>420</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Bizquit</Data>
+            <Adapter>timer_text</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>110</X>
+                <Y>22</Y>
+            </Position>
+            <TemplateName>_bar-pet</TemplateName>
+            <AdapterName>timer_time</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>110</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_bar-pet</TemplateName>
+            <AdapterName>timer_time</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>110</X>
+                <Y>26</Y>
+            </Position>
+            <TemplateName>_bar-pet</TemplateName>
+            <AdapterName>timer_time</AdapterName>
+        </StatusIconDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>296</X>
+                <Y>18</Y>
+            </Position>
+            <FontName>arial9b</FontName>
+            <Width>150</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <Adapter>timer_time</Adapter>
+        </ScalarLabelDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

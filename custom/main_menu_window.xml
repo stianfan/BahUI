@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>main_menu_window</Name>
+        <WindowId>main_menu</WindowId>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>320</TitleWidth>
+        <TitleHeight>64</TitleHeight>
+        <Width>320</Width>
+        <Height>185</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>10</X>
+                <Y>10</Y>
+            </Position>
+            <TemplateName>_daoc</TemplateName>
+        </ImageAreaDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>10</X>
+                <Y>10</Y>
+            </Position>
+            <TemplateName>_daoc</TemplateName>
+        </ImageAreaDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>320</Width>
+            <Height>185</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>8</X>
+                <Y>155</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <TemplateName>generic_hr_button</TemplateName>
+            <Label>?</Label>
+            <Width>22</Width>
+            <OnClickEvent>ToggleHelp</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <ControlId>20</ControlId>
+            <Position>
+                <X>115</X>
+                <Y>155</Y>
+            </Position>
+            <TemplateName>_button-gen-red</TemplateName>
+            <Label>Quit</Label>
+            <Width>90</Width>
+            <OnClickEvent>Quit</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>87</X>
+                <Y>97</Y>
+            </Position>
+            <Color>
+                <R>185</R>
+                <G>176</G>
+                <B>176</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>152</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>BahUI for Blackthorn</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>233</X>
+                <Y>97</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>153</G>
+                <B>51</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>46</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data> v0.91</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>102</X>
+                <Y>109</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>36</G>
+                <B>29</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>128</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>http://bahui.stian.fan</Data>
+        </LabelDef>
+
+
+        <ButtonDef>
+            <ControlId>20</ControlId>
+            <Position>
+                <X>131</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Settings</Label>
+            <OnClickEvent>ToggleOptions</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>20</ControlId>
+            <Position>
+                <X>61</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Interface</Label>
+            <OnClickEvent>ToggleInterfaceElements</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>20</ControlId>
+            <Position>
+                <X>201</X>
+                <Y>125</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Keybinds</Label>
+            <OnClickEvent>ShowKeyboardConfig</OnClickEvent>
+        </ButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

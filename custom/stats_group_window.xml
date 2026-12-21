@@ -1,0 +1,978 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>green_full_small</Name>
+        <Height>3</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>100</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>page2</TextureName>
+            <Left>
+                <X>154</X>
+                <Y>237</Y>
+            </Left>
+            <Repeat>
+                <X>154</X>
+                <Y>237</Y>
+            </Repeat>
+            <Right>
+                <X>154</X>
+                <Y>237</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>green_back_small</Name>
+        <Height>3</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>100</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>page2</TextureName>
+            <Left>
+                <X>154</X>
+                <Y>240</Y>
+            </Left>
+            <Repeat>
+                <X>154</X>
+                <Y>240</Y>
+            </Repeat>
+            <Right>
+                <X>154</X>
+                <Y>240</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>green_status_small</Name>
+        <ForegroundHResizeTemplate>green_full_small</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>green_back_small</BackgroundHResizeTemplate>
+        <Height>3</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <WindowTemplate>
+        <Name>stats_group</Name>
+        <WindowId>StatsGroup</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>false</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>192</Width>
+        <Height>360</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>31</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health0</AdapterName>
+        </StatusIconDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>33</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level0</Adapter>
+        </ScalarLabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>47</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>47</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power0</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>33</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color0</ColorAdapter>
+            <Adapter>group_name0</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>30</X>
+                <Y>50</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class0</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>31</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember0</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp0-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>72</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>88</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>88</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power1</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>74</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color1</ColorAdapter>
+            <Adapter>group_name1</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>91</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class1</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>74</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level1</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>72</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember1</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp1-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>113</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>129</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>129</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power2</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>115</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color2</ColorAdapter>
+            <Adapter>group_name2</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>132</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class2</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>115</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level2</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>113</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember2</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp2-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>154</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>170</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>170</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power3</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>156</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color3</ColorAdapter>
+            <Adapter>group_name3</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>173</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class3</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>156</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level3</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>154</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember3</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp3-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>195</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>211</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>211</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power4</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>197</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color4</ColorAdapter>
+            <Adapter>group_name4</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>214</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class4</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>197</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level4</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>195</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember4</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp4-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>236</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>252</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>252</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power5</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>238</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color5</ColorAdapter>
+            <Adapter>group_name5</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>255</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class5</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>238</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level5</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>236</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember5</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp5-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>277</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>293</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>293</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power6</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>279</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color6</ColorAdapter>
+            <Adapter>group_name6</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>296</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class6</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>279</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level6</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>277</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember6</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp6-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>318</Y>
+            </Position>
+            <TemplateName>_bar-128-hp</TemplateName>
+            <AdapterName>group_health7</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>334</Y>
+            </Position>
+            <TemplateName>_bar-128-end</TemplateName>
+            <AdapterName>group_endurance7</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>31</X>
+                <Y>334</Y>
+            </Position>
+            <TemplateName>_bar-128-pow</TemplateName>
+            <AdapterName>group_power7</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>320</Y>
+            </Position>
+            <Color>
+                <R>200</R>
+                <G>200</G>
+                <B>200</B>
+                <A>200</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <ColorAdapter>group_color7</ColorAdapter>
+            <Adapter>group_name7</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>337</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>80</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Adapter>group_class7</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>32</X>
+                <Y>320</Y>
+            </Position>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>16</Height>
+            <MaxCharacters>16</MaxCharacters>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level7</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>30</X>
+                <Y>318</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember7</OnClickEvent>
+            <Width>128</Width>
+            <Height>30</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp7-->
+
+
+        <ButtonDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>35</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Invite</Label>
+            <OnClickEvent>GroupInvite</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>1001</ControlId>
+            <Position>
+                <X>35</X>
+                <Y>4</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <TemplateName>button_large</TemplateName>
+            <Label>Disband</Label>
+            <OnClickEvent>GroupDisband</OnClickEvent>
+        </ButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

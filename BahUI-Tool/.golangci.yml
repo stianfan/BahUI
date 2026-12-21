@@ -1,0 +1,121 @@
+# Strict golangci-lint v2 configuration for AI-assisted Go projects (ohmygo).
+# Run:    golangci-lint run ./...
+# Format: golangci-lint fmt ./...
+# Docs:   https://golangci-lint.run/docs/configuration/file/
+version: "2"
+
+run:
+  # Lint _test.go files too. Exclusions below relax the noisy linters for tests only.
+  tests: true
+
+linters:
+  # Start from the standard set (errcheck, govet, ineffassign, staticcheck, unused)
+  # so no default check is silently dropped, then add the strict extras below.
+  default: standard
+  enable:
+    - gosec            # security patterns: injection, weak crypto, file permissions
+    - revive           # style and API hygiene; configured explicitly below
+    - errorlint        # errors.Is/As instead of ==, %w for wrapping
+    - contextcheck     # context must flow through the whole call chain
+    - gocritic         # diagnostic, style and performance checks
+    - nilerr           # catches "if err != nil { return nil }" style mistakes
+    - noctx            # HTTP requests and exec commands must carry a context
+    - bodyclose        # HTTP response bodies must be closed
+    - unconvert        # redundant type conversions
+    - unparam          # unused parameters and always-same return values
+    - misspell         # spelling in comments and strings
+    - errname          # sentinel errors are ErrFoo, error types are FooError
+    - exhaustive       # switches over enum-like types must list every member
+    - forcetypeassert  # x.(T) must use the comma-ok form
+
+  settings:
+    govet:
+      # Enables every analyzer (shadow, nilness, unusedwrite, ...).
+      enable-all: true
+      disable:
+        # Reordering struct fields to shrink padding churns diffs for little gain.
+        - fieldalignment
+
+    errcheck:
+      # Explicit "_ = f()" discards an error just as silently as a bare call; flag it.
+      check-blank: true
+      # Type assertions are covered by forcetypeassert, so errcheck's variant is left off.
+      check-type-assertions: false
+
+    gocritic:
+      enabled-tags:
+        - diagnostic
+        - style
+        - performance
+      disabled-checks:
+        # Flags almost every value-typed struct parameter; too noisy for config-style structs.
+        - hugeParam
+        # Fights revive's import/package naming and the stdlib conventions.
+        - importShadow
+
+    revive:
+      # Explicit rule list: revive only runs the rules named here.
+      rules:
+        - name: blank-imports
+        - name: bool-literal-in-expr
+        - name: context-as-argument
+        - name: context-keys-type
+        - name: defer
+        - name: dot-imports
+        - name: early-return
+        - name: empty-block
+        - name: error-naming
+        - name: error-return
+        - name: error-strings
+        - name: errorf
+        - name: exported
+        - name: if-return
+        - name: increment-decrement
+        - name: indent-error-flow
+        - name: package-comments
+        - name: range
+        - name: receiver-naming
+        - name: redefines-builtin-id
+        - name: string-of-int
+        - name: superfluous-else
+        - name: time-naming
+        - name: unconditional-recursion
+        - name: unexported-return
+        - name: unreachable-code
+        - name: unused-parameter
+        - name: use-any
+        - name: var-declaration
+        - name: var-naming
+
+    exhaustive:
+      # A "default:" branch must not hide newly added enum members from the switch check.
+      default-signifies-exhaustive: false
+
+    unparam:
+      # Library-style API surface should not carry dead parameters either.
+      check-exported: true
+
+    misspell:
+      locale: US
+
+  exclusions:
+    # Generated code is not ours to lint.
+    generated: lax
+    rules:
+      # Tests: ignoring returned errors and using fixed temp paths or literal
+      # credentials/ports are normal in fixtures. Keep these relaxed for tests only.
+      - path: '_test\.go$'
+        linters:
+          - gosec
+          - errcheck
+
+formatters:
+  enable:
+    - gofmt
+    - goimports        # groups stdlib / third-party / local imports
+  # Set goimports local-prefixes to the module path (e.g. github.com/<owner>/ohmygo)
+  # so project-internal imports sort into their own group.
+  # settings:
+  #   goimports:
+  #     local-prefixes:
+  #       - github.com/<owner>/ohmygo

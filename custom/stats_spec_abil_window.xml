@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <ListBoxTemplate>
+        <Name>listbox_green_bg</Name>
+        <LinePadding>3</LinePadding>
+        <CellPadding>7</CellPadding>
+        <LabelLength>128</LabelLength>
+        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
+        <DrawScroll>true</DrawScroll>
+        <ScrollbarTopOffset>2</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
+        <Sorting>false</Sorting>
+        <BackgroundTemplate>tool_tip_background</BackgroundTemplate>
+        <IconTemplate>plain_icon_small</IconTemplate>
+        <TextFont>
+            <Name>arial9b</Name>
+            <ColorNormal>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorHighlit>
+                <R>204</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorGreyed>
+                <R>102</R>
+                <G>102</G>
+                <B>102</B>
+                <A>255</A>
+            </ColorGreyed>
+            <TextTopOffset>-1</TextTopOffset>
+            <TextBottomOffset>0</TextBottomOffset>
+            <TextLeftOffset>0</TextLeftOffset>
+            <TextRightOffset>0</TextRightOffset>
+            <LineOffset>2</LineOffset>
+        </TextFont>
+            <IconSize>
+                <X>16</X>
+                <Y>16</Y>
+            </IconSize>
+    </ListBoxTemplate>
+
+
+    <ListBoxTemplate>
+        <Name>listbox_small_bg</Name>
+        <LinePadding>2</LinePadding>
+        <CellPadding>10</CellPadding>
+        <LabelLength>128</LabelLength>
+        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
+        <DrawScroll>true</DrawScroll>
+        <ScrollbarTopOffset>2</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
+        <Sorting>false</Sorting>
+        <BackgroundTemplate>dlg_interior_large</BackgroundTemplate>
+        <IconTemplate>plain_icon_small</IconTemplate>
+        <TextFont>
+            <Name>brit9</Name>
+            <ColorNormal>
+                <R>192</R>
+                <G>192</G>
+                <B>192</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorHighlit>
+                <R>192</R>
+                <G>192</G>
+                <B>192</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorGreyed>
+                <R>127</R>
+                <G>127</G>
+                <B>127</B>
+                <A>255</A>
+            </ColorGreyed>
+            <TextTopOffset>0</TextTopOffset>
+            <TextBottomOffset>0</TextBottomOffset>
+            <TextLeftOffset>0</TextLeftOffset>
+            <TextRightOffset>0</TextRightOffset>
+            <LineOffset>2</LineOffset>
+        </TextFont>
+            <IconSize>
+                <X>16</X>
+                <Y>16</Y>
+            </IconSize>
+    </ListBoxTemplate>
+
+
+    <ListBoxTemplate>
+        <Name>listbox_skill_bg</Name>
+        <LinePadding>5</LinePadding>
+        <CellPadding>7</CellPadding>
+        <LabelLength>128</LabelLength>
+        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
+        <DrawScroll>true</DrawScroll>
+        <ScrollbarTopOffset>2</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
+        <Sorting>false</Sorting>
+        <BackgroundTemplate>dlg_interior_large</BackgroundTemplate>
+        <IconTemplate>plain_icon_small</IconTemplate>
+        <TextFont>
+            <Name>arial9</Name>
+            <ColorNormal>
+                <R>192</R>
+                <G>192</G>
+                <B>192</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorHighlit>
+                <R>192</R>
+                <G>192</G>
+                <B>192</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorGreyed>
+                <R>127</R>
+                <G>127</G>
+                <B>127</B>
+                <A>255</A>
+            </ColorGreyed>
+            <TextTopOffset>-1</TextTopOffset>
+            <TextBottomOffset>0</TextBottomOffset>
+            <TextLeftOffset>0</TextLeftOffset>
+            <TextRightOffset>0</TextRightOffset>
+            <LineOffset>2</LineOffset>
+        </TextFont>
+            <IconSize>
+                <X>16</X>
+                <Y>16</Y>
+            </IconSize>
+    </ListBoxTemplate>
+
+
+    <WindowTemplate>
+        <Name>stats_spec_abil</Name>
+        <WindowId>Stats_Spec_Abil</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>192</Width>
+        <Height>416</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <ControlId>c_controlBackgroundImage</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>192</Width>
+            <Height>416</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>11</X>
+                <Y>3</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>164</Width>
+            <Height>18</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>Specializations</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1003</ControlId>
+            <Position>
+                <X>3</X>
+                <Y>3</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>_font-number</FontName>
+            <Width>96</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>pts: 300</Data>
+            <Adapter>stats_spec_points</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ListBoxDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>3</X>
+                <Y>20</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <Width>183</Width>
+            <Height>86</Height>
+            <TemplateName>listbox_green_bg</TemplateName>
+            <AdapterName>stats_specs</AdapterName>
+            <Sorting>false</Sorting>
+            <Columns>2</Columns>
+            <IconTemplate>plain_icon_small</IconTemplate>
+            <ShowIndicator>false</ShowIndicator>
+            <ShowDefaultToolTips>false</ShowDefaultToolTips>
+            <OnHeaderClickEvent></OnHeaderClickEvent>
+            <OnClickEvent></OnClickEvent>
+        </ListBoxDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>11</X>
+                <Y>111</Y>
+            </Position>
+            <Color>
+                <R>51</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>169</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Abilities</Data>
+            <Adapter>none</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ListBoxDef>
+            <ControlId>1001</ControlId>
+            <Position>
+                <X>3</X>
+                <Y>126</Y>
+            </Position>
+            <Width>183</Width>
+            <Height>165</Height>
+            <TemplateName>listbox_green_bg</TemplateName>
+            <AdapterName>stats_abil</AdapterName>
+            <Sorting>false</Sorting>
+            <Columns>2</Columns>
+            <IconTemplate>plain_icon_small</IconTemplate>
+            <ShowIndicator>false</ShowIndicator>
+            <ShowDefaultToolTips>true</ShowDefaultToolTips>
+            <OnHeaderClickEvent></OnHeaderClickEvent>
+            <OnClickEvent></OnClickEvent>
+        </ListBoxDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>11</X>
+                <Y>296</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>169</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Tradeskills</Data>
+            <Adapter>none</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ListBoxDef>
+            <ControlId>1002</ControlId>
+            <Position>
+                <X>3</X>
+                <Y>311</Y>
+            </Position>
+            <Width>183</Width>
+            <Height>102</Height>
+            <TemplateName>listbox_green_bg</TemplateName>
+            <AdapterName>stats_trades</AdapterName>
+            <Sorting>false</Sorting>
+            <Columns>2</Columns>
+            <IconTemplate>plain_icon_small</IconTemplate>
+            <ShowIndicator>false</ShowIndicator>
+            <ShowDefaultToolTips>false</ShowDefaultToolTips>
+            <OnHeaderClickEvent></OnHeaderClickEvent>
+            <OnClickEvent></OnClickEvent>
+        </ListBoxDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

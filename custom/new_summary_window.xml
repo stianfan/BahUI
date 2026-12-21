@@ -1,0 +1,1376 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>new_summary_window</Name>
+        <WindowId>new_summary</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>false</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>526</Width>
+        <Height>192</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health0</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>15</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class0</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>1</X>
+                <Y>1</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health0</AdapterName>
+        </StatusIconDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>1</X>
+                <Y>46</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_0icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color0</ColorAdapter>
+            <Adapter>group_name0</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>76</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>53</X>
+                <Y>27</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>105</X>
+                <Y>26</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power0</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp0-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>132</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health1</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>132</X>
+                <Y>15</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class1</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>133</X>
+                <Y>1</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health1</AdapterName>
+        </StatusIconDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>133</X>
+                <Y>46</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_1icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>132</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color1</ColorAdapter>
+            <Adapter>group_name1</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>208</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>233</X>
+                <Y>26</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>185</X>
+                <Y>27</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health1</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp1-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>264</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health2</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>264</X>
+                <Y>15</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class2</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>265</X>
+                <Y>1</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health2</AdapterName>
+        </StatusIconDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>265</X>
+                <Y>46</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_2icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>264</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color2</ColorAdapter>
+            <Adapter>group_name2</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>340</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>370</X>
+                <Y>27</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>317</X>
+                <Y>27</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health2</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp2-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>396</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health3</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>396</X>
+                <Y>15</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class3</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>397</X>
+                <Y>1</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health3</AdapterName>
+        </StatusIconDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>397</X>
+                <Y>46</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_3icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>396</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color3</ColorAdapter>
+            <Adapter>group_name3</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>472</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>502</X>
+                <Y>27</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>449</X>
+                <Y>27</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health3</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp3-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health4</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>111</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class4</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>1</X>
+                <Y>97</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health4</AdapterName>
+        </StatusIconDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>1</X>
+                <Y>142</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_4icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>98</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color4</ColorAdapter>
+            <Adapter>group_name4</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>76</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>106</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>53</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health4</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp4-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>132</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health5</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>132</X>
+                <Y>111</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class5</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>133</X>
+                <Y>97</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health5</AdapterName>
+        </StatusIconDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>133</X>
+                <Y>142</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_5icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>132</X>
+                <Y>98</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color5</ColorAdapter>
+            <Adapter>group_name5</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>208</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>238</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>185</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health5</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp5-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>264</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health6</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>264</X>
+                <Y>111</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class6</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>265</X>
+                <Y>97</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health6</AdapterName>
+        </StatusIconDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>265</X>
+                <Y>142</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_6icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>264</X>
+                <Y>98</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color6</ColorAdapter>
+            <Adapter>group_name6</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>340</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>370</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>317</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health6</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp6-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>396</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-b-bg</TemplateName>
+            <AdapterName>group_health7</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>396</X>
+                <Y>111</Y>
+            </Position>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>16</Height>
+            <MaxCharacters>12</MaxCharacters>
+            <Adapter>group_class7</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>397</X>
+                <Y>97</Y>
+            </Position>
+            <TemplateName>_hh-hp</TemplateName>
+            <AdapterName>group_health7</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>396</X>
+                <Y>98</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>130</Width>
+            <Height>22</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color7</ColorAdapter>
+            <Adapter>group_name7</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>397</X>
+                <Y>142</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>3</Rows>
+            <Columns>8</Columns>
+            <BaseAdapterName>group_7icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-end</TemplateName>
+            <AdapterName>group_endurance7</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>472</X>
+                <Y>126</Y>
+            </Position>
+            <TemplateName>_hh-pow</TemplateName>
+            <AdapterName>group_power7</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>502</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-s-pow</TemplateName>
+            <AdapterName>group_power7</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>449</X>
+                <Y>123</Y>
+            </Position>
+            <TemplateName>_num-b-hp</TemplateName>
+            <AdapterName>group_health7</AdapterName>
+        </StatusIconDef>
+
+
+        <!--grp7-->
+
+
+        <ButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember0</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>132</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember1</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>264</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember2</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>396</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember3</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember4</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>132</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember5</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>264</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember6</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>396</X>
+                <Y>96</Y>
+            </Position>
+            <TemplateName>_hh-select-buff</TemplateName>
+            <OnClickEvent>SelectGroupMember7</OnClickEvent>
+        </ButtonDef>
+
+
+        <!--mez-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-mez</TemplateName>
+            <AdapterName>group_status7</AdapterName>
+        </StatusIconDef>
+
+
+        <!--diz-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-diz</TemplateName>
+            <AdapterName>group_status7</AdapterName>
+        </StatusIconDef>
+
+
+        <!--psn-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-psn</TemplateName>
+            <AdapterName>group_status7</AdapterName>
+        </StatusIconDef>
+
+
+        <!--ns-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>24</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>3</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>135</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>267</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>399</X>
+                <Y>120</Y>
+            </Position>
+            <TemplateName>_status-ns</TemplateName>
+            <AdapterName>group_status7</AdapterName>
+        </StatusIconDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

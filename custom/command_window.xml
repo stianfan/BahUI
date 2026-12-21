@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>command</Name>
+        <WindowId>Command</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>168</Width>
+        <Height>32</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <ButtonDef>
+            <ControlId>0</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_cmd-attack</TemplateName>
+            <OnClickEvent>ToggleAttackMode</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>1</ControlId>
+            <Position>
+                <X>136</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_cmd-sprint</TemplateName>
+            <OnClickEvent>Sprint</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>2</ControlId>
+            <Position>
+                <X>68</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_cmd-sit</TemplateName>
+            <OnClickEvent>ToggleSitting</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>4</ControlId>
+            <Position>
+                <X>34</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_cmd-stick</TemplateName>
+            <OnClickEvent>Stick</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>6</ControlId>
+            <Position>
+                <X>34</X>
+                <Y>17</Y>
+            </Position>
+            <TemplateName>_cmd-face</TemplateName>
+            <OnClickEvent>Face</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>7</ControlId>
+            <Position>
+                <X>102</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_cmd-pray</TemplateName>
+            <OnClickEvent>Pray</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>10</ControlId>
+            <Position>
+                <X>102</X>
+                <Y>17</Y>
+            </Position>
+            <TemplateName>_cmd-bind</TemplateName>
+            <OnClickEvent>Bind</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>15</ControlId>
+            <Position>
+                <X>68</X>
+                <Y>17</Y>
+            </Position>
+            <TemplateName>_cmd-afk</TemplateName>
+            <OnClickEvent>Afk</OnClickEvent>
+        </ButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

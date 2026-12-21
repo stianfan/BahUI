@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>mini_info</Name>
+        <WindowId>MiniInfo</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>210</TitleWidth>
+        <TitleHeight>18</TitleHeight>
+        <Width>210</Width>
+        <Height>124</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>210</Width>
+            <Height>99</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>-50</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>310</Width>
+            <Height>26</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>MiniInfo0</Data>
+            <Adapter>mini_info_string0</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1001</ControlId>
+            <Position>
+                <X>42</X>
+                <Y>21</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>153</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>164</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>MiniInfo1</Data>
+            <Adapter>mini_info_string1</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1002</ControlId>
+            <Position>
+                <X>42</X>
+                <Y>44</Y>
+            </Position>
+            <Color>
+                <R>153</R>
+                <G>153</G>
+                <B>153</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>164</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>MiniInfo2</Data>
+            <Adapter>mini_info_string2</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1003</ControlId>
+            <Position>
+                <X>42</X>
+                <Y>56</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9red</FontName>
+            <Width>164</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>MiniInfo3</Data>
+            <Adapter>mini_info_string3</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1004</ControlId>
+            <Position>
+                <X>42</X>
+                <Y>70</Y>
+            </Position>
+            <Color>
+                <R>153</R>
+                <G>153</G>
+                <B>153</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>164</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>MiniInfo4</Data>
+            <Adapter>mini_info_string4</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1005</ControlId>
+            <Position>
+                <X>5</X>
+                <Y>88</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>204</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9red</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Mini Info 5</Data>
+            <Adapter>mini_info_string5</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1006</ControlId>
+            <Position>
+                <X>5</X>
+                <Y>107</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9red</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Mini Info6</Data>
+            <Adapter>mini_info_string6</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1007</ControlId>
+            <Position>
+                <X>42</X>
+                <Y>33</Y>
+            </Position>
+            <Color>
+                <R>235</R>
+                <G>219</G>
+                <B>178</B>
+                <A>255</A>
+            </Color>
+            <FontName>arial9b</FontName>
+            <Width>164</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Mini Info7</Data>
+            <Adapter>mini_info_string7</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <IconDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>23</X>
+                <Y>36</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName></AdapterName>
+            <IconId>-1</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <ButtonDef>
+            <ControlId>1100</ControlId>
+            <Position>
+                <X>145</X>
+                <Y>129</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Info</Label>
+            <OnClickEvent>Delve</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>1101</ControlId>
+            <Position>
+                <X>145</X>
+                <Y>88</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Repair</Label>
+            <OnClickEvent>Repair</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>1102</ControlId>
+            <Position>
+                <X>145</X>
+                <Y>108</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Craft</Label>
+            <OnClickEvent>Craft</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>1103</ControlId>
+            <Position>
+                <X>45</X>
+                <Y>129</Y>
+            </Position>
+            <TemplateName>button_large</TemplateName>
+            <Label>Salvage</Label>
+            <OnClickEvent>Salvage</OnClickEvent>
+        </ButtonDef>
+
+
+        <ListBoxDef>
+            <ControlId>1200</ControlId>
+            <Position>
+                <X>7</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <Width>190</Width>
+            <Height>40</Height>
+            <TemplateName>listbox_nobg_sm_grey</TemplateName>
+            <AdapterName>mini_info_use_list</AdapterName>
+            <Sorting>false</Sorting>
+            <Columns>2</Columns>
+            <IconTemplate>plain_icon_small</IconTemplate>
+            <ShowIndicator>false</ShowIndicator>
+            <ShowDefaultToolTips>false</ShowDefaultToolTips>
+            <OnHeaderClickEvent></OnHeaderClickEvent>
+            <OnClickEvent></OnClickEvent>
+        </ListBoxDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

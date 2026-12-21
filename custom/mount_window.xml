@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>mount</Name>
+        <WindowId>Mount</WindowId>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>101</TitleWidth>
+        <TitleHeight>12</TitleHeight>
+        <Width>101</Width>
+        <Height>46</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>101</Width>
+            <Height>46</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>6</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>36</G>
+                <B>29</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>60</Width>
+            <Height>22</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Speed</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>6</X>
+                <Y>16</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>204</G>
+                <B>204</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>64</Width>
+            <Height>22</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Gem</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>8</X>
+                <Y>26</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>153</G>
+                <B>51</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>64</Width>
+            <Height>22</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Slot</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>58</X>
+                <Y>6</Y>
+            </Position>
+            <TemplateName>icon_socket_large</TemplateName>
+        </ImageAreaDef>
+
+
+        <DockableIconDef>
+            <ControlId>1001</ControlId>
+            <Position>
+                <X>58</X>
+                <Y>6</Y>
+            </Position>
+            <Icontemplatename>plain_icon_large</Icontemplatename>
+        </DockableIconDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <VerticalResizeImageTemplate>
+        <Name>vault_blank</Name>
+        <Width>16</Width>
+        <TopHeight>2</TopHeight>
+        <RepeatHeight>16</RepeatHeight>
+        <BottomHeight>2</BottomHeight>
+        <Texture>
+            <TextureName>page2</TextureName>
+            <Top>
+                <X>161</X>
+                <Y>140</Y>
+            </Top>
+            <Repeat>
+                <X>110</X>
+                <Y>117</Y>
+            </Repeat>
+            <Bottom>
+                <X>159</X>
+                <Y>141</Y>
+            </Bottom>
+        </Texture>
+    </VerticalResizeImageTemplate>
+
+
+    <WindowTemplate>
+        <Name>vault_window</Name>
+        <WindowId>Vault</WindowId>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>300</TitleWidth>
+        <TitleHeight>18</TitleHeight>
+        <Width>300</Width>
+        <Height>410</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>300</Width>
+            <Height>410</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1001</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>10</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>36</G>
+                <B>29</B>
+                <A>255</A>
+            </Color>
+            <FontName>overpass-shadow</FontName>
+            <Width>200</Width>
+            <Height>22</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Storage Vault</Data>
+        </LabelDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>9</X>
+                <Y>31</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>280</Width>
+            <Height>366</Height>
+        </FullResizeImageDef>
+
+
+        <VerticalResizeImageDef>
+            <Position>
+                <X>11</X>
+                <Y>31</Y>
+            </Position>
+            <TemplateName>vault_blank</TemplateName>
+            <Height>361</Height>
+        </VerticalResizeImageDef>
+
+
+        <ListBoxDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>9</X>
+                <Y>28</Y>
+            </Position>
+            <Width>280</Width>
+            <Height>366</Height>
+            <TemplateName>listbox_nobg_sm_bright</TemplateName>
+            <AdapterName>vault_items</AdapterName>
+            <Sorting>false</Sorting>
+            <Columns>2</Columns>
+            <IconTemplate>plain_icon_small</IconTemplate>
+            <ShowIndicator>false</ShowIndicator>
+            <ShowDefaultToolTips>false</ShowDefaultToolTips>
+            <OnHeaderClickEvent></OnHeaderClickEvent>
+            <OnClickEvent></OnClickEvent>
+        </ListBoxDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

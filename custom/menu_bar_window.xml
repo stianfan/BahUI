@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://daoc.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <WindowTemplate>
+        <Name>menu_bar_window</Name>
+        <WindowId>menu_bar</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>338</Width>
+        <Height>32</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <ButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <ToolTipID>19</ToolTipID>
+            <TemplateName>_menu-bag</TemplateName>
+            <OnClickEvent>ToggleStatsInventory</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>204</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_menu-guild</TemplateName>
+            <OnClickEvent>Community</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>34</X>
+                <Y>0</Y>
+            </Position>
+            <ToolTipID>18</ToolTipID>
+            <TemplateName>_menu-char</TemplateName>
+            <OnClickEvent>ToggleStatsAttributes</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>68</X>
+                <Y>0</Y>
+            </Position>
+            <ToolTipID>20</ToolTipID>
+            <TemplateName>_menu-skills</TemplateName>
+            <OnClickEvent>ToggleStatsSkills</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>102</X>
+                <Y>0</Y>
+            </Position>
+            <ToolTipID>21</ToolTipID>
+            <TemplateName>_menu-styles</TemplateName>
+            <OnClickEvent>ToggleStatsStyles</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>136</X>
+                <Y>0</Y>
+            </Position>
+            <ToolTipID>22</ToolTipID>
+            <TemplateName>_menu-spells</TemplateName>
+            <OnClickEvent>ToggleStatsSpells</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>170</X>
+                <Y>0</Y>
+            </Position>
+            <ToolTipID>23</ToolTipID>
+            <TemplateName>_menu-grp</TemplateName>
+            <OnClickEvent>ToggleStatsGroup</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>238</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_menu-keep</TemplateName>
+            <OnClickEvent>Realm</OnClickEvent>
+            <OnShiftClickEvent>Realm_Bonuses</OnShiftClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>272</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_menu-relic</TemplateName>
+            <OnClickEvent>Relic</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
+                <X>306</X>
+                <Y>0</Y>
+            </Position>
+            <ToolTipID>140</ToolTipID>
+            <TemplateName>_menu-stats</TemplateName>
+            <OnClickEvent>ToggleMainMenu</OnClickEvent>
+            <OnShiftClickEvent>ToggleInterfaceElements</OnShiftClickEvent>
+        </ButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

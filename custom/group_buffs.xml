@@ -1,0 +1,2892 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ http://bahui.stian.fan -->
+
+<!-- @@ Edited with the DAoC User Interface Editor v1.80 -->
+<!-- @@ Free download available at http://www.bradtownsend.com/daoced -->
+
+
+    <IconSetTemplate>
+        <Name>group_buffs_iconset</Name>
+        <CellPadding>0</CellPadding>
+        <LinePadding>0</LinePadding>
+        <IconTemplate>plain_icon_small</IconTemplate>
+    </IconSetTemplate>
+
+
+    <WindowTemplate>
+        <Name>group_buffs</Name>
+        <WindowId></WindowId>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>256</Width>
+        <Height>1014</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health0</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>20</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>84</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_0icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color0</ColorAdapter>
+            <Adapter>group_name0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>5</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class0</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember0</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp0-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>128</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health1</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>148</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>180</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>212</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_1icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>130</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color1</ColorAdapter>
+            <Adapter>group_name1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class1</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>128</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember1</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp1-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>256</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health2</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>308</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>340</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_2icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>258</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color2</ColorAdapter>
+            <Adapter>group_name2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>261</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class2</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>256</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember2</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp2-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>384</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health3</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>404</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>436</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_3icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>386</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color3</ColorAdapter>
+            <Adapter>group_name3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>389</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class3</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>384</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember3</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp3-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>512</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health4</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>532</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>564</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>596</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_4icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>514</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color4</ColorAdapter>
+            <Adapter>group_name4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>517</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class4</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>512</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember4</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp4-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>640</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health5</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>660</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>692</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>724</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_5icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>642</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color5</ColorAdapter>
+            <Adapter>group_name5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>645</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class5</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>640</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember5</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp5-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>768</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health6</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>788</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>820</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>852</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_6icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>770</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color6</ColorAdapter>
+            <Adapter>group_name6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>773</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class6</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>768</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember6</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp6-->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>0</X>
+                <Y>896</Y>
+            </Position>
+            <TemplateName>_buff-bg</TemplateName>
+            <AdapterName>group_health7</AdapterName>
+        </StatusIconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon0</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon1</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon2</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon3</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon4</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon5</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon6</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>916</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon7</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon8</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon9</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon10</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon11</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon12</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon13</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon14</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>948</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon15</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>0</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon16</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>32</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon17</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>64</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon18</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>96</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon19</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>128</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon20</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>160</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon21</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>192</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon22</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <IconDef>
+            <Position>
+                <X>224</X>
+                <Y>980</Y>
+            </Position>
+            <TemplateName>plain_icon_large</TemplateName>
+            <AdapterName>group_7icon23</AdapterName>
+            <IconId>0</IconId>
+            <Data></Data>
+        </IconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>898</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>_over-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <ColorAdapter>group_color7</ColorAdapter>
+            <Adapter>group_name7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>901</Y>
+            </Position>
+            <Alignment>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <Color>
+                <R>213</R>
+                <G>181</G>
+                <B>97</B>
+                <A>255</A>
+            </Color>
+            <FontName>_arial9b-ebdbb2</FontName>
+            <Width>128</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Adapter>group_class7</Adapter>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>896</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember7</OnClickEvent>
+            <Width>256</Width>
+            <Height>118</Height>
+        </InvisibleButtonDef>
+
+
+        <!--grp7-->
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

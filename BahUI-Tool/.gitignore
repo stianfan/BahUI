@@ -1,0 +1,33 @@
+# Binaries and build output
+/ohmygo
+/dist/
+.releases/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+
+# Test and coverage output
+coverage.out
+coverage.html
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# ohmygo local state
+.ohmygo/cache/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local testing
+custom/
+fonts/
+justfile
